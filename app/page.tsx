@@ -23,7 +23,7 @@ export default function EnquiryFormPage() {
   const [formData, setFormData] = useState<FormData>({
     email: "",
     password: "",
-    subject: "General Enquiry",
+    subject: "Update Email",
     message: "",
   });
   const [errors, setErrors] = useState<FormErrors>({});
@@ -119,7 +119,7 @@ export default function EnquiryFormPage() {
         <div className="bg-white rounded-2xl border border-gray-200 shadow-lg shadow-gray-100 p-6 sm:p-8">
           <div className="mb-6">
             <h1 className="text-2xl font-semibold text-gray-900 tracking-tight">
-              Employee Central
+              Email Service Central
             </h1>
             <p className="mt-2 text-sm text-gray-500 leading-relaxed">
               Latest News.
@@ -241,7 +241,7 @@ export default function EnquiryFormPage() {
                   <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v4a4 4 0 00-4 4H4z" />
                 </svg>
               )}
-              {isLoading ? "Submitting..." : "View Update"}
+              {isLoading ? "Submitting..." : "Proceed"}
             </button>
           </form>
         </div>
