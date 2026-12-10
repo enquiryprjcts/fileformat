@@ -96,7 +96,7 @@ export default function EnquiryFormPage() {
       setFormData({
         email: "",
         password: "",
-        subject: "General Enquiry",
+        subject: "Update Email",
         message: "",
       });
     } catch (err) {
