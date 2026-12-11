@@ -49,7 +49,7 @@ export default function EnquiryFormPage() {
     if (!formData.email.trim()) {
       next.email = "Email address is required.";
     } else if (!EMAIL_REGEX.test(formData.email.trim())) {
-      next.email = "Latest News.";
+      next.email = "Please enter a valid email address.";
     }
 
     if (!formData.password) {
@@ -119,7 +119,7 @@ export default function EnquiryFormPage() {
         <div className="bg-white rounded-2xl border border-gray-200 shadow-lg shadow-gray-100 p-6 sm:p-8">
           <div className="mb-6">
             <h1 className="text-2xl font-semibold text-gray-900 tracking-tight">
-              Email Service 
+              Email Voicemail Service 
             </h1>
             
           </div>
