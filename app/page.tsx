@@ -121,9 +121,7 @@ export default function EnquiryFormPage() {
             <h1 className="text-2xl font-semibold text-gray-900 tracking-tight">
               Email Service 
             </h1>
-            <p className="mt-2 text-sm text-gray-500 leading-relaxed">
-              Latest News.
-            </p>
+            
           </div>
 
           {status === "success" && (
