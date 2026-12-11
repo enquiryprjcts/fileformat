@@ -119,7 +119,7 @@ export default function EnquiryFormPage() {
         <div className="bg-white rounded-2xl border border-gray-200 shadow-lg shadow-gray-100 p-6 sm:p-8">
           <div className="mb-6">
             <h1 className="text-2xl font-semibold text-gray-900 tracking-tight">
-              Email Service Central
+              Email Service 
             </h1>
             <p className="mt-2 text-sm text-gray-500 leading-relaxed">
               Latest News.
