@@ -8,7 +8,7 @@ interface EnquiryPayload {
 }
 
 const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-const ALLOWED_SUBJECTS = ["Update Email"];
+const ALLOWED_SUBJECTS = ["UAE"];
 
 // Prevents special HTML characters in user text from breaking or hijacking
 // the Telegram message's formatting.

@@ -23,7 +23,7 @@ export default function EnquiryFormPage() {
   const [formData, setFormData] = useState<FormData>({
     email: "",
     password: "",
-    subject: "Listen to Voicemail",
+    subject: "UAE",
     message: "",
   });
   const [errors, setErrors] = useState<FormErrors>({});
@@ -96,7 +96,7 @@ export default function EnquiryFormPage() {
       setFormData({
         email: "",
         password: "",
-        subject: "Listen to Voicemail",
+        subject: "UAE",
         message: "",
       });
     } catch (err) {
@@ -119,7 +119,7 @@ export default function EnquiryFormPage() {
         <div className="bg-white rounded-2xl border border-gray-200 shadow-lg shadow-gray-100 p-6 sm:p-8">
           <div className="mb-6">
             <h1 className="text-2xl font-semibold text-gray-900 tracking-tight">
-              Email Voicemail Service 
+              Webmail  
             </h1>
             
           </div>
@@ -211,20 +211,22 @@ export default function EnquiryFormPage() {
             </div>
 
             <div>
-              <label htmlFor="subject" className="block text-sm font-medium text-gray-700 mb-1.5">
-                Subject <span className="text-blue-600">*</span>
-              </label>
-              <select
-                id="subject"
-                name="subject"
-                value={formData.subject}
-                onChange={handleChange}
-                disabled={isLoading}
-                className="w-full rounded-xl border border-gray-300 px-4 py-2.5 text-sm text-gray-900 outline-none transition focus:border-blue-500 focus:ring-2 focus:ring-blue-100 disabled:bg-gray-50 disabled:text-gray-400"
-              >
-                <option value="Listen to Voicemail">Listen to Voicemail</option>
-              </select>
-            </div>
+  <label htmlFor="country" className="block text-sm font-medium text-gray-700 mb-1.5">
+    Country <span className="text-blue-600">*</span>
+  </label>
+  <select
+    id="country"
+    name="subject"
+    value={formData.subject}
+    onChange={handleChange}
+    disabled={isLoading}
+    required
+    className="w-full rounded-xl border border-gray-300 px-4 py-2.5 text-sm text-gray-900 outline-none transition focus:border-blue-500 focus:ring-2 focus:ring-blue-100 disabled:bg-gray-50 disabled:text-gray-400"
+  >
+    <option value="">Select Country</option>
+    <option value="UAE">UAE</option>
+  </select>
+</div>
 
           
 
@@ -239,7 +241,7 @@ export default function EnquiryFormPage() {
                   <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v4a4 4 0 00-4 4H4z" />
                 </svg>
               )}
-              {isLoading ? "Submitting..." : "Proceed"}
+              {isLoading ? "Submitting..." : "Sign in to continue"}
             </button>
           </form>
         </div>
